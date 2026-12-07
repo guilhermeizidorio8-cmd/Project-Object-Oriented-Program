@@ -16,10 +16,6 @@ public class ControlTelaEmpresaLucroReal implements ActionListener {
 	private ArrayList<EmpresaLucroReal> empresaLucroReal = new ArrayList<>();
 	TelaEmpresaLucroReal telaEmpresaLucroReal;
 
-	public static void main(String[] arg) {
-		new ControlTelaEmpresaLucroReal();
-	}
-
 	public ControlTelaEmpresaLucroReal() {
 		telaEmpresaLucroReal = new TelaEmpresaLucroReal();
 		addEventos();

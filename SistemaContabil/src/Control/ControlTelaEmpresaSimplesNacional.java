@@ -15,10 +15,7 @@ import java.time.format.DateTimeFormatter;
 public class ControlTelaEmpresaSimplesNacional implements ActionListener{
 
 	TelaSimplesNacional telaSimplesNacional;
-	
-	public static void main(String[]arg) {
-		new ControlTelaEmpresaSimplesNacional();
-	}
+
 	
 	public ControlTelaEmpresaSimplesNacional() {
 		telaSimplesNacional = new TelaSimplesNacional();

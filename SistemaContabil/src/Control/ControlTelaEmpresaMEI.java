@@ -15,10 +15,6 @@ public class ControlTelaEmpresaMEI implements ActionListener {
 
 	TelaEmpresaMEI telaEmpresaMei;
 	
-	public static void main (String[]arg) {
-		new ControlTelaEmpresaMEI();
-	}
-	
 	public ControlTelaEmpresaMEI() {
 		telaEmpresaMei = new TelaEmpresaMEI();
 		addEventos();
