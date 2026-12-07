@@ -1,0 +1,15 @@
+
+
+================= Dados da empresa =================
+CNPJ: 57611535000116
+Razão Social: Simples
+Nome Fantasia: Nacional
+Estado: AM
+Município: manaus
+Atividade Principal (Anexo): Anexo 2 - Industria
+Faturamento Anual: R$ 720000
+Faturamento Mensal: R$ 60000
+Aliquota Efetiva: 8.08
+Data de Inicio: 12/02/2023
+Número de Funcionarios: 1
+===================================================

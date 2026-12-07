@@ -1,0 +1,15 @@
+
+================= Dados da empresa =================
+CNPJ: 39077965000118
+Razão Social: Teste Mei
+Nome Fantasia: Mewi
+Estado: BA
+Município: Jequie
+Ocupação Principal: Comercio
+Ocupação Secundária: Nenhuma
+Faturamento Anual: R$ 60000
+Faturamento Mensal: R$ 5000
+Valor Mensal do DAS: R$ 82.05
+Data de Abertura: 12/02/2026
+Possui Funcionário: Não
+===================================================

@@ -1,0 +1,22 @@
+
+================= Dados da empresa =================
+- CNPJ: 90915317000140
+- Razão Social: Lucro Presumido
+- Nome Fantasia: Presumido Lucro
+- Estado: SP
+- Municipio: Sao Paulo
+- Atividade Principal: Revenda a varejo de combustiveis e gas natural
+- Atividade Secundaria: Servicos hospitalares
+- Receita Anual: R$4200000
+- Receita Trimestral: R$1400000
+- Percentual de Presunção: 1.6%
+- Base Presumida: R$22400.00
+- Alíquota IRPJ: 0.15
+- Alíquota CSLL: 0.09
+- IRPJ devido: R$3360.00
+- CSLL devida: R$2016.00
+- Valor do PIS: R$9100.00
+- Valor do COFINS: R$42000.00
+- Total de tributos trimestrais: R$56476.00
+- Data de início: 12/02/2026
+===================================================
